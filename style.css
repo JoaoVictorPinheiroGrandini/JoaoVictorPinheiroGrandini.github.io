@@ -1,0 +1,20 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: #1f2933;
+  background: #ffffff;
+}
+
+main {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 3rem 1.25rem;
+}
+
+h1 { margin: 0 0 .25rem; line-height: 1.2; }
+h2 { margin: 0; font-size: 1.2rem; }
+ul { margin: 2rem 0; padding: 0; list-style: none; }
+li { padding: 1rem 0; border-top: 1px solid #d5dbe1; }
+li p { margin: .25rem 0 0; }
+a { color: #0b5cad; }
